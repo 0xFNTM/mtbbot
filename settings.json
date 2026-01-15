@@ -6,8 +6,8 @@
   },
 
   "server": {
-    "ip": "Tyrox_x.aternos.me", 
-    "port": 48211,   
+    "ip": "dynamic-6.magmanode.com", 
+    "port": 25822,   
     "version": "1.12.1"   
   },
 
@@ -35,8 +35,8 @@
       "repeat-delay": 60,
 
       "messages": [
-        "I'm a regular player",
-        "Subscibe To Tyrox!",
+        "I'm a negular player",
+        "Nigger",
         "I Like to Play Minecraft!"
       ]
     },
